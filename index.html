@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>POA PRA TI</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="#inicio" class="logo">POA <span>PRA TI</span></a>
+        <nav class="menu" id="navigation">
+            <a href="#inicio">Início</a>
+            <a href="#explorar">Explorar</a>
+            <a href="#eventos">Eventos</a>
+            <a href="#favoritos">Favoritos</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <span class="tag">PORTO ALEGRE, DO SEU JEITO</span>
+            <h1>Descubra <span>Porto Alegre</span> do seu jeito.</h1>
+            <p>Encontre lugares, experiências e eventos para aproveitar o melhor da cidade.</p>
+            <a href="#explorar" class="button">Explorar a cidade</a>
+        </div>
+    </section>
+
+    <section class="section" id="explorar">
+        <div class="section-heading">
+            <span class="tag">EXPLORE POA</span>
+            <h2>O que você está procurando?</h2>
+            <p>Escolha uma categoria ou pesquise um lugar.</p>
+        </div>
+
+        <input type="text" id="searchInput" placeholder="Pesquisar lugares...">
+
+        <div class="categories">
+            <button class="category active" data-category="Todos">Todos</button>
+            <button class="category" data-category="Cultura">Cultura</button>
+            <button class="category" data-category="Gastronomia">Gastronomia</button>
+            <button class="category" data-category="Passeios">Passeios</button>
+            <button class="category" data-category="Destinos diurnos">Destinos diurnos</button>
+            <button class="category" data-category="Destinos noturnos">Destinos noturnos</button>
+        </div>
+
+        <div class="places-grid" id="placesContainer"></div>
+
+        <div class="location-area">
+            <h3>Encontre lugares perto de você</h3>
+            <p>Permita o acesso à localização para identificar sua posição.</p>
+            <button class="button" id="locationButton">Usar minha localização</button>
+            <p id="locationMessage"></p>
+        </div>
+    </section>
+
+    <section class="section events" id="eventos">
+        <div class="section-heading">
+            <span class="tag">AGENDA CULTURAL</span>
+            <h2>O que está acontecendo?</h2>
+            <p>Ideias para sair da rotina e aproveitar a cidade.</p>
+        </div>
+
+        <div class="event-card">
+            <div>
+                <span class="event-label">EVENTO EM DESTAQUE</span>
+                <h3>Feira de Arte e Cultura na Redenção</h3>
+                <p>Neste domingo, das 10h às 18h, no Parque Farroupilha. Exposição de artesanato local, música ao vivo e gastronomia ao ar livre.</p>
+            </div>
+            <div class="event-decoration">POA</div>
+        </div>
+    </section>
+
+    <section class="section" id="favoritos">
+        <div class="section-heading">
+            <span class="tag">SUA LISTA</span>
+            <h2>Seus lugares favoritos</h2>
+            <p>Salve os lugares que você deseja conhecer.</p>
+        </div>
+
+        <div class="places-grid" id="favoritesContainer"></div>
+    </section>
+
+    <footer class="footer">
+        <a href="#inicio" class="logo">POA <span>PRA TI</span></a>
+        <p>Guia cultural e turístico de Porto Alegre</p>
+        <p>Feito por clara</p>
+        <small>© 2026 POA PRA TI</small>
+    </footer>
+
+    <script src="script js/script.js"></script>
+</body>
+</html>
